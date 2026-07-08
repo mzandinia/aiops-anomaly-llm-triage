@@ -1,0 +1,17 @@
+{
+  "model_type": "MLPClassifier",
+  "hidden_layers": [
+    16,
+    8
+  ],
+  "input_features": [
+    "count",
+    "hour",
+    "dow"
+  ],
+  "bundle_size_bytes": 15177,
+  "estimated_latency_ms_cpu": 0.158,
+  "quantization": "float32",
+  "privacy": "on-device inference; no raw telemetry egress",
+  "platform": "Linux"
+}
